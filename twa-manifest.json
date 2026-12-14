@@ -1,0 +1,19 @@
+{
+  "packageId": "com.falnightoracle.app",
+  "host": "fal-night-oracle-vdyp21.freebuff.site",
+  "name": "FĀL — Night Oracle",
+  "launcherName": "FĀL",
+  "display": "standalone",
+  "themeColor": "#0b0818",
+  "backgroundColor": "#05040d",
+  "startUrl": "/",
+  "iconUrl": "https://fal-night-oracle-vdyp21.freebuff.site/icon-512.png",
+  "maskableIconUrl": "https://fal-night-oracle-vdyp21.freebuff.site/icon-maskable.svg",
+  "shortcuts": [
+    { "name": "Tarot", "shortName": "Tarot", "url": "/?rite=tarot" },
+    { "name": "Hafez", "shortName": "Hafez", "url": "/?rite=hafez" }
+  ],
+  "signingKey": { "path": "./android.keystore", "alias": "fal-key" },
+  "appVersionName": "1.0.0",
+  "appVersionCode": 1
+}

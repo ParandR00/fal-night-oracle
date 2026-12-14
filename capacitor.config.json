@@ -1,0 +1,20 @@
+{
+  "appId": "com.falnightoracle.app",
+  "appName": "FĀL",
+  "webDir": "dist",
+  "bundledWebRuntime": false,
+  "server": {
+    "url": "https://fal-night-oracle-vdyp21.freebuff.site",
+    "cleartext": false
+  },
+  "ios": {
+    "contentInset": "automatic",
+    "preferredContentMode": "mobile"
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchShowDuration": 2000,
+      "backgroundColor": "#05040d"
+    }
+  }
+}
