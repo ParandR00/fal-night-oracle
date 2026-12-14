@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://fal-night-oracle-vdyp21.freebuff.site/sitemap.xml
